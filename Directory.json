@@ -4,7 +4,7 @@
     "homepage": "https://github.com/DimonByte/HostlistDirectory",
     "license": "Unlicense license",
     "schemaVersion": 2,
-    "lastUpdated": "2026-12-31T23:35:07Z",
+    "lastUpdated": "2027-01-01T06:50:13Z",
     "totalLists": 197,
     "reachableLists": 196,
     "formats": {
@@ -51,13 +51,13 @@
       "sha256": "f2d89a0f4b60d420a852419352473c2d3bde02b4a9772dd2cc7eb448200bd070",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/badmojr/1Hosts/main/Lite/adblock.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/badmojr/1Hosts",
         "description": "Advanced DNS filter/blocklists for privacy, security, and clean browsing.",
         "license": "MPL-2.0",
-        "stars": 2313,
+        "stars": 2312,
         "archived": false,
         "pushedAt": "2026-09-03T12:28:12Z"
       }
@@ -95,13 +95,13 @@
       "sha256": "200ee8a0e20d708b731c44e8c5cd8d219b927db6525f77a4341e8aa9c8678bf1",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/badmojr/1Hosts/main/Xtra/adblock.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/badmojr/1Hosts",
         "description": "Advanced DNS filter/blocklists for privacy, security, and clean browsing.",
         "license": "MPL-2.0",
-        "stars": 2313,
+        "stars": 2312,
         "archived": false,
         "pushedAt": "2026-09-03T12:28:12Z"
       }
@@ -122,29 +122,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/AdguardTeam/AdGuardSDNSFilter/gh-pages/Filters/filter.txt"
       ],
-      "entries": 213072,
+      "entries": 213205,
       "declaredEntries": null,
       "formatType": "adblock",
       "detectedFormat": "adblock",
       "license": "GPL-3.0",
       "expiry": null,
       "expiresHours": null,
-      "lastModified": "2026-12-31T22:07:50Z",
+      "lastModified": "2027-01-01T06:15:08Z",
       "version": null,
       "notes": null,
-      "sizeBytes": 5205338,
-      "sha256": "aee4cec1a46b0eb81f3a1c74a4c68e11ff3e58b35ed7684ebc39cc42b3c7eed9",
+      "sizeBytes": 5208246,
+      "sha256": "80ac1ce1a07d86639de1a46f6f4437e49599e24a9f52f53bc01de13bb5674836",
       "status": "ok",
       "servedFrom": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/AdguardTeam/AdGuardSDNSFilter",
         "description": "AdGuard DNS filter",
         "license": "GPL-3.0",
         "stars": 1486,
         "archived": false,
-        "pushedAt": "2026-12-31T22:07:57Z"
+        "pushedAt": "2027-01-01T06:15:16Z"
       }
     },
     {
@@ -170,22 +170,22 @@
       "license": "GPL-3.0",
       "expiry": null,
       "expiresHours": null,
-      "lastModified": "2026-12-31T22:07:52Z",
+      "lastModified": "2027-01-01T06:15:11Z",
       "version": null,
       "notes": null,
       "sizeBytes": 55518,
-      "sha256": "76433fb0553b663df89b7a5153c261b35081d54793b32c1274698103df5c0356",
+      "sha256": "ee0f920bf181bb13e70cfbe5224ba5b092a2a2e5af1456826b287f487f62cbd4",
       "status": "ok",
       "servedFrom": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/adguard_popup_filter.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/AdguardTeam/AdGuardSDNSFilter",
         "description": "AdGuard DNS filter",
         "license": "GPL-3.0",
         "stars": 1486,
         "archived": false,
-        "pushedAt": "2026-12-31T22:07:57Z"
+        "pushedAt": "2027-01-01T06:15:16Z"
       }
     },
     {
@@ -216,13 +216,13 @@
       "sha256": "bc1fc66f9eedd31f008726b245994ea6d93257eb73788742c8839622baee399a",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule",
         "description": "众多优秀广告规则的上游、开源社区中最棒的广告过滤器之一。适配AdGuard/Home/DNS、AdAway、hosts、Mosdns、ClashMeta、QuantumultX等主流广告拦截工具/代理工具。",
         "license": "GPL-3.0",
-        "stars": 7740,
+        "stars": 7747,
         "archived": false,
         "pushedAt": "2026-12-30T14:03:43Z"
       }
@@ -257,8 +257,8 @@
       "sha256": "637eb5cea90f4b79c804ddac0dea480e22f694115990b62316d53c7bfb43e879",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareAdGuardHome.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/DandelionSprout/adfilt",
         "description": "The place where I, DandelionSprout, store my web filter lists for countless topics, including my Nordic adblock list. As simple as that, really.",
@@ -296,8 +296,8 @@
       "sha256": "1c212cf0c28d0a2258adce957a27e2142bbb9539d76bf43184da23f04e9f9d93",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/AdGuard%20Home%20Compilation%20List/AdGuardHomeCompilationList-Notifications.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/DandelionSprout/adfilt",
         "description": "The place where I, DandelionSprout, store my web filter lists for countless topics, including my Nordic adblock list. As simple as that, really.",
@@ -336,8 +336,8 @@
       "sha256": "8c7a98c8d1b06943640678e3402a0c1ff4fdedaf19fc80993b697baa8a399b7b",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/GameConsoleAdblockList.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/DandelionSprout/adfilt",
         "description": "The place where I, DandelionSprout, store my web filter lists for countless topics, including my Nordic adblock list. As simple as that, really.",
@@ -363,22 +363,22 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/easylist/easylist/gh-pages/easylist.txt"
       ],
-      "entries": 82353,
+      "entries": 82451,
       "declaredEntries": null,
       "formatType": "adblock",
       "detectedFormat": "adblock",
       "license": "GPL-3.0 / CC-BY-SA-3.0",
       "expiry": "4 days (update frequency)",
       "expiresHours": 96,
-      "lastModified": "2026-12-31T23:31:00Z",
-      "version": "202612312331",
+      "lastModified": "2027-01-01T06:14:00Z",
+      "version": "202701010614",
       "notes": "Browser filter list (cosmetic rules); only part of it applies to DNS blocking.",
-      "sizeBytes": 2289406,
-      "sha256": "60a9ed1b7e8d16cb99047732f714545451a6872ef3db14c250f331ed46fef5da",
+      "sizeBytes": 2291609,
+      "sha256": "c29bc4b09cb65ac6d838cc086fcd60ecb2cb1d4c53f3e37a7add7e4e3f921ce1",
       "status": "ok",
       "servedFrom": "https://easylist.to/easylist/easylist.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -397,22 +397,22 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt"
       ],
-      "entries": 56464,
+      "entries": 56468,
       "declaredEntries": null,
       "formatType": "adblock",
       "detectedFormat": "adblock",
       "license": "GPL-3.0 / CC-BY-SA-3.0",
       "expiry": "4 days (update frequency)",
       "expiresHours": 96,
-      "lastModified": "2026-12-31T23:27:00Z",
-      "version": "202612312327",
+      "lastModified": "2027-01-01T06:14:00Z",
+      "version": "202701010614",
       "notes": "Browser filter list; only part of it applies to DNS blocking.",
-      "sizeBytes": 1537793,
-      "sha256": "6e187166590fd0fac42dfb546fc68abe1ae0d490f5064d1d2b6cbefe478d1fda",
+      "sizeBytes": 1537876,
+      "sha256": "74df78fbfea27864dcce592fa49824c26ba938149f0ccf6ea919b0f7df96af96",
       "status": "ok",
       "servedFrom": "https://easylist.to/easylist/easyprivacy.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -449,15 +449,15 @@
       "sha256": "dfb18e6a9fac6c4fc07aabebe611ddc09156e26050bcec0ce19241ce02a1d33d",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/light.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -495,15 +495,15 @@
       "sha256": "01fa381b11f46e9e122e36c903f5f7c58b05935119794fc1eeaf64d6a906075a",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/multi.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -545,15 +545,15 @@
       "sha256": "8687e1614214801e34c23bba11c46e19c71de03baa7f29fbd24b432cb68525f7",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -596,15 +596,15 @@
       "sha256": "b6ae2b4caf952311e28c5b14e2b704cca3d64b3715be879ceaba6822d46d3ad8",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.plus.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -647,15 +647,15 @@
       "sha256": "1b47917fc323a900626ccbc0b6e4eeafb43a5cec11e43104547fa047eae7f4c1",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/ultimate.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -691,15 +691,15 @@
       "sha256": "c899b0595e4e6a87c3082ae6b9fe84b7d80f95ee3d3a5aee844dbaf74bb7537e",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.amazon.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -735,15 +735,15 @@
       "sha256": "cb45c0d2a27e0929ec7aff12affc62702ac0e32d225fa553151ce950b0051a5c",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.apple.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -779,15 +779,15 @@
       "sha256": "9c0290796d727d063c7d5d2a86181e3ae0627e6b61ababab2cf47dc85dda13c2",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.huawei.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -823,15 +823,15 @@
       "sha256": "5f8a8dfe7d33d53fb88b73bf829527282d0f2b7ace40b1a1aaca4ae33d3f1606",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.lgwebos.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -867,15 +867,15 @@
       "sha256": "2440767ec3a68cae336b88bde98e0dc44270e8f41739d9d685befa3c52f663e4",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.oppo-realme.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -911,15 +911,15 @@
       "sha256": "54c01a89645c10f833d07699bf2bc650ab56901b8c15c2476f61bc90a2c99aa0",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.roku.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -955,15 +955,15 @@
       "sha256": "b639b05c7765a3cba8edc9dee3e9123f33ea83943e97852787ce5bd3ef72e483",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.samsung.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -999,15 +999,15 @@
       "sha256": "7d7a41b98eae0a881607cfeff14f1ea82ea9f13f01a80ba067c2eae657c83225",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.tiktok.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1043,15 +1043,15 @@
       "sha256": "104c3e0a625b6b2d52e6ba4457c72c26087820da510a8edb7346b4df77d551b6",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.tiktok.extended.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1087,15 +1087,15 @@
       "sha256": "2bdd601d2f2c36d946f1f2f6a7161f0e359e0379f6d1ba6d8625878ad7b5ecd3",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.vivo.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1131,15 +1131,15 @@
       "sha256": "1a83e8c0b5e53880baa9e9b7aa5ebc6ae95e8d75264b3d3c284f2ba9bed0fcfa",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.winoffice.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1175,15 +1175,15 @@
       "sha256": "3ec3efd99c76303bd8e5f715b9aa8f09302ce32b3d32476d0005b9a6443b5390",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.xiaomi.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1219,15 +1219,15 @@
       "sha256": "a6442d26a21bc1a679f53fa65a85431a1f6e3a8e69bc9e4bee4c60ae3560320e",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/hoster.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1263,15 +1263,15 @@
       "sha256": "8f181ee3ef419d2d467a28f3a03badd6e05e7d6ea7b87a6c8faaf918e8536b72",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/dyndns.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1307,15 +1307,15 @@
       "sha256": "99da69b972ffab09d7677bcdd1e6f860e558f042e9958f23297c123073a40d59",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1353,15 +1353,15 @@
       "sha256": "6f11878129483b4ded7d08597639f78fb8fa387a3fb02efb42ffa59c72a5c606",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh-vpn-proxy-bypass.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1397,15 +1397,15 @@
       "sha256": "1fa928bbe20d611acc1c26a01cd8d6f566a1ae2ebe262d5da02b66faba806294",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/fake.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1441,15 +1441,15 @@
       "sha256": "24d71d7268af1c732006288fa28ecbbe55a53ea6299cf8445407282a6074312e",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/spam-tlds.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1488,15 +1488,15 @@
       "sha256": "dc4ba33f39e02796a72208054a52641071272f307207d5cc0bcf4befafe801c5",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1535,15 +1535,15 @@
       "sha256": "8da0f2aeac702cd64fd46be1c7a743933c187ad4e6d57ff3b1e1528c49bef461",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.medium.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1582,15 +1582,15 @@
       "sha256": "871f4ce8bb6be7757f59c038fd8016cdcbed124876cabf4813877b28c3ab0eca",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.mini.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1625,15 +1625,15 @@
       "sha256": "79072d113f4a9e18d4ad044bb081d318306ae1b51a85ad21e910e1560cfb7528",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/urlshortener.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1667,15 +1667,15 @@
       "sha256": "52cdfea53e284caef426cbc6425567c83a2173cb61f076eb5ebcefbc24baf6de",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/anti.piracy.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1709,15 +1709,15 @@
       "sha256": "7df3b7c8f0fd798682c2b360f432eadb2e45c8e0db5c1d272c39a9521c3d8670",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/gambling.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1752,15 +1752,15 @@
       "sha256": "53fe6da49371d98fe5d4f8bcb409ed9f1fd1a04d0c9d912d00dcbad8f1729147",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/nsfw.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1795,15 +1795,15 @@
       "sha256": "514d2a27c86c5d005bfd0ef89a8a6ad18eecd631520c8a4e148124e5c83370d8",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/popupads.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1837,15 +1837,15 @@
       "sha256": "f97c9de042e61e2f51ff562199dc0939cde2d777202970b88b3aff871ae18165",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/social.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -1865,22 +1865,22 @@
         "https://curbengh.github.io/malware-filter/phishing-filter-agh.txt",
         "https://malware-filter.pages.dev/phishing-filter-agh.txt"
       ],
-      "entries": 14296,
+      "entries": 14191,
       "declaredEntries": null,
       "formatType": "adblock",
       "detectedFormat": "adblock",
       "license": "CC0-1.0 / MIT",
       "expiry": "12 hours (update frequency)",
       "expiresHours": 12,
-      "lastModified": "2026-12-31T12:02:23Z",
+      "lastModified": "2027-01-01T00:02:31Z",
       "version": null,
       "notes": null,
-      "sizeBytes": 427789,
-      "sha256": "4542ebf7a80348223dd5ff8f5dd27d79b9f2de925064a4d6504d258cd8165ccd",
+      "sizeBytes": 424826,
+      "sha256": "68fc4c924e831cd57930bd1ee36a80bfd293ec29bb44c94f86137d4a20548550",
       "status": "ok",
       "servedFrom": "https://malware-filter.gitlab.io/malware-filter/phishing-filter-agh.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -1900,22 +1900,22 @@
         "https://curbengh.github.io/malware-filter/urlhaus-filter-agh.txt",
         "https://malware-filter.pages.dev/urlhaus-filter-agh.txt"
       ],
-      "entries": 22275,
+      "entries": 22289,
       "declaredEntries": null,
       "formatType": "adblock",
       "detectedFormat": "adblock",
       "license": "CC0-1.0 / MIT",
       "expiry": "12 hours (update frequency)",
       "expiresHours": 12,
-      "lastModified": "2026-12-31T12:11:20Z",
+      "lastModified": "2027-01-01T00:14:25Z",
       "version": null,
       "notes": null,
-      "sizeBytes": 409382,
-      "sha256": "8c5b30453d0e33433936345824ebcbe9bd189ab6076f8ca7d4029d54296c81cc",
+      "sizeBytes": 409849,
+      "sha256": "72dd9543491082bd081ce683fe299dee1f72bad090b5a9ca0ff6dc540c5cba81",
       "status": "ok",
       "servedFrom": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-agh.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -1936,22 +1936,22 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/sjhgvr/oisd/main/abp_big.txt"
       ],
-      "entries": 220923,
-      "declaredEntries": 220923,
+      "entries": 212475,
+      "declaredEntries": 212475,
       "formatType": "adblock",
       "detectedFormat": "adblock",
       "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
       "expiry": "1 hours",
       "expiresHours": 1,
-      "lastModified": "2026-12-31T23:06:45Z",
-      "version": "202612312306",
+      "lastModified": "2027-01-01T06:15:55Z",
+      "version": "202701010615",
       "notes": null,
-      "sizeBytes": 4974349,
-      "sha256": "70f0f7d256e01b6cbbae52a86e41ae8fb1c16d71424f0833579d9446c53c9662",
+      "sizeBytes": 4782779,
+      "sha256": "bdd8b0ce13512339395e3a258b06beed47254d467c9306cb79eae16a3f18af93",
       "status": "ok",
       "servedFrom": "https://big.oisd.nl/",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -1970,22 +1970,22 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/sjhgvr/oisd/main/abp_nsfw.txt"
       ],
-      "entries": 513075,
-      "declaredEntries": 513075,
+      "entries": 514425,
+      "declaredEntries": 514425,
       "formatType": "adblock",
       "detectedFormat": "adblock",
       "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
       "expiry": "1 hours",
       "expiresHours": 1,
-      "lastModified": "2026-12-31T21:06:56Z",
-      "version": "202612312106",
+      "lastModified": "2027-01-01T05:03:33Z",
+      "version": "202701010503",
       "notes": null,
-      "sizeBytes": 10395712,
-      "sha256": "619896e512bb15e716f57b80706b524293c71612ccf9c7041928b1190f54d0f4",
+      "sizeBytes": 10419257,
+      "sha256": "9149c1173a4148f3e215f27d49730f8c3d351f5ed52e975f676f71ca984fb0ba",
       "status": "ok",
       "servedFrom": "https://nsfw.oisd.nl/",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -2004,22 +2004,22 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/sjhgvr/oisd/main/abp_small.txt"
       ],
-      "entries": 71561,
-      "declaredEntries": 71561,
+      "entries": 70580,
+      "declaredEntries": 70580,
       "formatType": "adblock",
       "detectedFormat": "adblock",
       "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
       "expiry": "1 hours",
       "expiresHours": 1,
-      "lastModified": "2026-12-31T20:11:36Z",
-      "version": "202612312011",
+      "lastModified": "2027-01-01T06:16:55Z",
+      "version": "202701010616",
       "notes": null,
-      "sizeBytes": 1610506,
-      "sha256": "e2c85df8620d6ea7073271381abee6e90e0cac3b9ff2d1d8c19e49012ae4c64e",
+      "sizeBytes": 1587090,
+      "sha256": "0d3f2b717dc54d4d4f7d96560c783e5bd8785536deea2fcc38e19895cf7ca783",
       "status": "ok",
       "servedFrom": "https://small.oisd.nl/",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -2050,8 +2050,8 @@
       "sha256": "56e2ac5f386e2f3043e01affb8409b4352375fc3b3ead430a38368b4cf9582ec",
       "status": "ok",
       "servedFrom": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=adblockplus&showintro=1&mimetype=plaintext",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -2083,15 +2083,15 @@
       "sha256": "92d4efb09310b1d13346f0a2f662ad70ec55cb4be66dbe6e657b07abd022053e",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/badware.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/uBlockOrigin/uAssets",
         "description": "Filter lists for uBlock Origin & uBlock Origin Lite",
         "license": "GPL-3.0",
-        "stars": 6251,
+        "stars": 6252,
         "archived": false,
-        "pushedAt": "2026-12-31T19:27:50Z"
+        "pushedAt": "2027-01-01T06:35:59Z"
       }
     },
     {
@@ -2128,15 +2128,15 @@
       "sha256": "2f81421f28351d2725b50c4cb38eb6392ca5fc62ed892821812bd5b5d8341e08",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/light.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -2174,15 +2174,15 @@
       "sha256": "f3ffcf55e0f51a23014b3cf9b5ed59885ca078ec7628649adad95e087c06b52b",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/multi.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -2224,15 +2224,15 @@
       "sha256": "c0e36ef170740cd2dea879d6a57ac9da31fecb98fdc902a7b0fe41bf250db30a",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/pro.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -2275,15 +2275,15 @@
       "sha256": "3b5ff1167d39a9283637d928788bd8a45d6f1c80c5ea1988fd6ac113ac266251",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/pro.plus.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -2326,15 +2326,15 @@
       "sha256": "fd2a3650cdf167968e631444b14a3b50f54eddda2d29ff1288a553f9041165cf",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/ultimate.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -2370,15 +2370,15 @@
       "sha256": "844a82be1eb164513d5d8165597fa08b5e2d0e7cb464fc00e1cb5cd253a3234e",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/doh.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -2417,15 +2417,15 @@
       "sha256": "03c3fe82366ee10db4cc783254a70c8fa8af04690e5759760da75377833d2c74",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/tif.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -2464,15 +2464,15 @@
       "sha256": "698f4102e5f10c6a06c0ae04980d3b78ef752563f98b7aa54398a47183ff1efd",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/tif.medium.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -2511,15 +2511,15 @@
       "sha256": "8865d363ec953e099f79902c923c8db6cb5ac541fa25062a025292591bfa9afb",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/dnsmasq/tif.mini.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -2540,22 +2540,22 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/sjhgvr/oisd/main/dnsmasq2_big.txt"
       ],
-      "entries": 220923,
-      "declaredEntries": 220923,
+      "entries": 212475,
+      "declaredEntries": 212475,
       "formatType": "DNSMasq",
       "detectedFormat": "dnsmasq",
       "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
       "expiry": "1 hours",
       "expiresHours": 1,
-      "lastModified": "2026-12-31T23:06:47Z",
-      "version": "202612312306",
+      "lastModified": "2027-01-01T06:15:58Z",
+      "version": "202701010615",
       "notes": null,
-      "sizeBytes": 6078951,
-      "sha256": "636b66fc36bbce3448a699730acbee8e6b6fa05cd30424ed11ca904154b24916",
+      "sizeBytes": 5845141,
+      "sha256": "0c5938f8ac65d8a916a8fa7f4d7644a678aedad3f127ed5bbadd978ab6d09b34",
       "status": "ok",
       "servedFrom": "https://big.oisd.nl/dnsmasq2",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -2574,22 +2574,22 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/sjhgvr/oisd/main/dnsmasq2_small.txt"
       ],
-      "entries": 71561,
-      "declaredEntries": 71561,
+      "entries": 70580,
+      "declaredEntries": 70580,
       "formatType": "DNSMasq",
       "detectedFormat": "dnsmasq",
       "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
       "expiry": "1 hours",
       "expiresHours": 1,
-      "lastModified": "2026-12-31T20:11:36Z",
-      "version": "202612312011",
+      "lastModified": "2027-01-01T06:16:57Z",
+      "version": "202701010616",
       "notes": null,
-      "sizeBytes": 1968298,
-      "sha256": "a27274dde88dc8f6d09d87a5313688aca859381cfcc06613e86b53848e9e0c2b",
+      "sizeBytes": 1939977,
+      "sha256": "f0ae6895a0f77301d1d0c5647563e950bcfd98eebb04bf1752680b29285aec16",
       "status": "ok",
       "servedFrom": "https://small.oisd.nl/dnsmasq2",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -2624,13 +2624,13 @@
       "sha256": "a6b60cd190b7899f493c5f29b4f4073d42014505d2957563cf9cd247842b8ad1",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/badmojr/1Hosts/main/Lite/domains.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/badmojr/1Hosts",
         "description": "Advanced DNS filter/blocklists for privacy, security, and clean browsing.",
         "license": "MPL-2.0",
-        "stars": 2313,
+        "stars": 2312,
         "archived": false,
         "pushedAt": "2026-09-03T12:28:12Z"
       }
@@ -2668,13 +2668,13 @@
       "sha256": "d81068e9919cd15a110751e13f0f5b17d6022e0deb460412b447e456d05c0f8d",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/badmojr/1Hosts/main/Xtra/domains.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/badmojr/1Hosts",
         "description": "Advanced DNS filter/blocklists for privacy, security, and clean browsing.",
         "license": "MPL-2.0",
-        "stars": 2313,
+        "stars": 2312,
         "archived": false,
         "pushedAt": "2026-09-03T12:28:12Z"
       }
@@ -2708,8 +2708,8 @@
       "sha256": "f9040220aa52e1310a2a78e303df52aa5666d696916ce657a229885154b01afd",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/AssoEchap/stalkerware-indicators",
         "description": "Indicators of stalkerware apps",
@@ -2737,29 +2737,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/domains/light.txt"
       ],
-      "entries": 171945,
-      "declaredEntries": 171952,
+      "entries": 171853,
+      "declaredEntries": 171860,
       "formatType": "domains-subdomains",
       "detectedFormat": "domains",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T23:00:00Z",
-      "version": "2026.1230.2300.40",
+      "lastModified": "2026-12-31T23:01:00Z",
+      "version": "2026.1231.2301.09",
       "notes": null,
-      "sizeBytes": 4309541,
-      "sha256": "8e49f1ed3928d79eb55c3599c8db31ac64b77e68569b52f71d888822b93f3bed",
+      "sizeBytes": 4301110,
+      "sha256": "bb280d43891f25e359f04c89588411f02f5bca68bcb748ac6cca2a2a128118ac",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/domains/light.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -2781,29 +2781,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/domains/multi.txt"
       ],
-      "entries": 377606,
-      "declaredEntries": 377618,
+      "entries": 378763,
+      "declaredEntries": 378775,
       "formatType": "domains-subdomains",
       "detectedFormat": "domains",
       "license": "GPL-3.0",
       "expiry": null,
       "expiresHours": null,
-      "lastModified": "2026-12-30T22:59:00Z",
-      "version": "2026.1230.2259.35",
+      "lastModified": "2026-12-31T23:00:00Z",
+      "version": "2026.1231.2300.06",
       "notes": null,
-      "sizeBytes": 8791188,
-      "sha256": "431438b185f3a4418e9924b133ef07c0bfa28a995e931f904c0de89d9194a364",
+      "sizeBytes": 8825830,
+      "sha256": "77bc2b952fd5183b87f3dc399adf5ed1cd849e97b48cee481caec0dec0546087",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/domains/multi.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -2829,29 +2829,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/domains/pro.txt"
       ],
-      "entries": 466251,
-      "declaredEntries": 466271,
+      "entries": 467484,
+      "declaredEntries": 467503,
       "formatType": "domains-subdomains",
       "detectedFormat": "domains",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T23:01:00Z",
-      "version": "2026.1230.2301.05",
+      "lastModified": "2026-12-31T23:01:00Z",
+      "version": "2026.1231.2301.36",
       "notes": null,
-      "sizeBytes": 10996299,
-      "sha256": "b16aa9583ddc09b8e77f21209670b3f9ab470d6d4d7e59edfc2ca0a3335eccd0",
+      "sizeBytes": 11033191,
+      "sha256": "c31fcf2ec652e3baf059a4e8a356ec56184047cfeda15b3ac3f5a3c051bd8476",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/domains/pro.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -2878,29 +2878,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/domains/pro.plus.txt"
       ],
-      "entries": 539860,
-      "declaredEntries": 539887,
+      "entries": 541563,
+      "declaredEntries": 541589,
       "formatType": "domains-subdomains",
       "detectedFormat": "domains",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T23:04:00Z",
-      "version": "2026.1230.2304.07",
+      "lastModified": "2026-12-31T23:04:00Z",
+      "version": "2026.1231.2304.50",
       "notes": "Aggressive: may block some legitimate sites.",
-      "sizeBytes": 12586926,
-      "sha256": "5427054a7f20990d65410607fdefb73ec4def47abae7a84746ff93426019fc60",
+      "sizeBytes": 12633728,
+      "sha256": "723ed3b7e222398363f575ef69c653f2f37a351300ea3737072f7b2b31139dd1",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/domains/pro.plus.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -2927,29 +2927,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/domains/ultimate.txt"
       ],
-      "entries": 602309,
-      "declaredEntries": 602345,
+      "entries": 604073,
+      "declaredEntries": 604108,
       "formatType": "domains-subdomains",
       "detectedFormat": "domains",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T23:05:00Z",
-      "version": "2026.1230.2305.57",
+      "lastModified": "2026-12-31T23:06:00Z",
+      "version": "2026.1231.2306.27",
       "notes": "Very aggressive: expect to allowlist things.",
-      "sizeBytes": 14345016,
-      "sha256": "8fbff4ec700746095d6977ad1d5d4f0a55bd2371f29c0d5983a5f2d893fd1518",
+      "sizeBytes": 14393341,
+      "sha256": "69d7ad8aa32b7bed1ee25de31cacccf0d89153b74e1ef2ea0f602127d75bc195",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/domains/ultimate.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -2983,8 +2983,8 @@
       "sha256": "658395f312e42fa70a194cf91ad843c6c80f89fd9b64f87b0b51812f0db4b4c3",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/nrd@latest/domains/dga14.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/nrd",
         "description": "Newly Registered Domains (NRD/DGA)",
@@ -3025,8 +3025,8 @@
       "sha256": "307a89d5b12a18acf1faeb461d60cde3b83a8ad79e66f57f0b038da43852b7e9",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/nrd@latest/domains/dga30.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/nrd",
         "description": "Newly Registered Domains (NRD/DGA)",
@@ -3067,8 +3067,8 @@
       "sha256": "2c07024fd5f02d83c41c34601a7afd9a51b6b74c8450ae8ebbaaf121f7409f48",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/nrd@latest/domains/dga7.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/nrd",
         "description": "Newly Registered Domains (NRD/DGA)",
@@ -3109,8 +3109,8 @@
       "sha256": "14904462ef80482248911f755ba9e44ae50eeaa75d1215637610d9ac32817605",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/nrd@latest/domains/nrd14-8.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/nrd",
         "description": "Newly Registered Domains (NRD/DGA)",
@@ -3151,8 +3151,8 @@
       "sha256": "c1b3b70672a1edadf8602ef873d6949d453f2cb98462a0883b2e48594523ad8f",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/nrd@latest/domains/nrd21-15.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/nrd",
         "description": "Newly Registered Domains (NRD/DGA)",
@@ -3193,8 +3193,8 @@
       "sha256": "8cea8e44f407f44a776788ca653b08a25b7c2cd9c49fa54bb9dd96e61f8e3003",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/nrd@latest/domains/nrd28-22.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/nrd",
         "description": "Newly Registered Domains (NRD/DGA)",
@@ -3235,8 +3235,8 @@
       "sha256": "5d65e067b4fd0cbce4c775c5562cf45ad495b7167e44ceb18f4eb1530f76ffe1",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/nrd@latest/domains/nrd35-29.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/nrd",
         "description": "Newly Registered Domains (NRD/DGA)",
@@ -3277,8 +3277,8 @@
       "sha256": "9bfb6a04c4f64dc15deb5053fc53405a51cd7b51fea95506141ea69f19a822ab",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/nrd@latest/domains/nrd7.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/nrd",
         "description": "Newly Registered Domains (NRD/DGA)",
@@ -3305,29 +3305,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/domains/doh.txt"
       ],
-      "entries": 3984,
-      "declaredEntries": 4001,
+      "entries": 3985,
+      "declaredEntries": 4002,
       "formatType": "domains-subdomains",
       "detectedFormat": "domains",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T15:20:00Z",
-      "version": "2026.1230.1520.04",
+      "lastModified": "2026-12-31T19:14:00Z",
+      "version": "2026.1231.1914.27",
       "notes": null,
-      "sizeBytes": 73034,
-      "sha256": "2a54897ab606ebd43dbb5098812838c328db27069417fbcd174e009c0a9655d2",
+      "sizeBytes": 73058,
+      "sha256": "994aa96635501bff3590efc4e94d7c0737842b6aa1f5081e59d7e775be77e672",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/domains/doh.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -3350,29 +3350,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/domains/tif.txt"
       ],
-      "entries": 958106,
-      "declaredEntries": 958153,
+      "entries": 1107110,
+      "declaredEntries": 1107160,
       "formatType": "domains-subdomains",
       "detectedFormat": "domains",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T22:50:00Z",
-      "version": "2026.1230.2250.22",
+      "lastModified": "2026-12-31T22:50:00Z",
+      "version": "2026.1231.2250.32",
       "notes": "Very large list.",
-      "sizeBytes": 17661250,
-      "sha256": "0e3091ab233ff55368fa1dda1b981bc917ecdf046cc5f8cd96e19af3041451ad",
+      "sizeBytes": 20512319,
+      "sha256": "50e4185eec0eacb299445c1cc0bbe68135fee35a00764107d5bd6a0c9634623e",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/domains/tif.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -3404,8 +3404,8 @@
       "sha256": "e69599960d90723acb31c3201eb2c586d0a52081a92b368e310b23101d7b0bb2",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/nickspaargaren/no-google/master/pihole-google.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/nickspaargaren/no-google",
         "description": "Completely block Google and its services",
@@ -3443,8 +3443,8 @@
       "sha256": "22d719cde872d51365f350e142e102be5c53dcbd668a795c0f51c14d1d812fbb",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/AmazonFireTV.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/Perflyst/PiHoleBlocklist",
         "description": "PiHole and AGH Blocklists",
@@ -3482,8 +3482,8 @@
       "sha256": "164b9bbb1030b69da5d0c2f5a327c7780c9674dc589f65996a974bb0184814ab",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/android-tracking.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/Perflyst/PiHoleBlocklist",
         "description": "PiHole and AGH Blocklists",
@@ -3521,8 +3521,8 @@
       "sha256": "b84625365a63ee7b9a3372d461ec386c95a1ab20eabcc1c5857cecb597662419",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SessionReplay.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/Perflyst/PiHoleBlocklist",
         "description": "PiHole and AGH Blocklists",
@@ -3560,8 +3560,8 @@
       "sha256": "d891473d90fc1caee465b1feb60d20b3b3ee2f90a398ae40aaf215f0050c9d4a",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/Perflyst/PiHoleBlocklist",
         "description": "PiHole and AGH Blocklists",
@@ -3585,22 +3585,22 @@
       ],
       "mainMirror": "https://phishing.army/download/phishing_army_blocklist.txt",
       "alternativeMirrors": [],
-      "entries": 146493,
-      "declaredEntries": 146493,
+      "entries": 146741,
+      "declaredEntries": 146741,
       "formatType": "domains-subdomains",
       "detectedFormat": "domains",
       "license": "CC BY-NC 4.0",
       "expiry": "4 hours",
       "expiresHours": 4,
-      "lastModified": "2026-12-31T23:00:25Z",
+      "lastModified": "2027-01-01T05:01:53Z",
       "version": null,
       "notes": null,
-      "sizeBytes": 3159679,
-      "sha256": "3e4b6648b480bf805caa4ef01046563b3e5758850f45eabd93b2ea58bf883239",
+      "sizeBytes": 3174904,
+      "sha256": "0ae26b51c6cfdaff6215716abcd882ebc4574d243b236f9ec80cb77c35187433",
       "status": "ok",
       "servedFrom": "https://phishing.army/download/phishing_army_blocklist.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -3617,22 +3617,22 @@
       ],
       "mainMirror": "https://phishing.army/download/phishing_army_blocklist_extended.txt",
       "alternativeMirrors": [],
-      "entries": 146493,
-      "declaredEntries": 146493,
+      "entries": 146741,
+      "declaredEntries": 146741,
       "formatType": "domains-subdomains",
       "detectedFormat": "domains",
       "license": "CC BY-NC 4.0",
       "expiry": "4 hours",
       "expiresHours": 4,
-      "lastModified": "2026-12-31T23:00:25Z",
+      "lastModified": "2027-01-01T05:01:53Z",
       "version": null,
       "notes": null,
-      "sizeBytes": 3159679,
-      "sha256": "3e4b6648b480bf805caa4ef01046563b3e5758850f45eabd93b2ea58bf883239",
+      "sizeBytes": 3174904,
+      "sha256": "0ae26b51c6cfdaff6215716abcd882ebc4574d243b236f9ec80cb77c35187433",
       "status": "ok",
       "servedFrom": "https://phishing.army/download/phishing_army_blocklist_extended.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -3663,7 +3663,7 @@
       "sha256": "67dfb88c38ffe88fc8143d044b3aae0047f9d121cd88d13d15f101d8e0cc40ce",
       "status": "unreachable",
       "servedFrom": "https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
       "lastSuccess": "2026-12-21T15:13:37Z",
       "repository": {
         "url": "https://github.com/Phishing-Database/Phishing.Database",
@@ -3701,8 +3701,8 @@
       "sha256": "2734dd3c0392023e3589628705af37f7645cadc32be8009c62b668441cfd4a4e",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Ads",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/ShadowWhisperer/BlockLists",
         "description": "Custom DNS block lists",
@@ -3739,8 +3739,8 @@
       "sha256": "88719e18d0779a209a3dfaa82951d13bcd2fb282676bf58f4d92145abacfa12f",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Dating",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/ShadowWhisperer/BlockLists",
         "description": "Custom DNS block lists",
@@ -3778,8 +3778,8 @@
       "sha256": "0f58d1f9698ddd2f3a3138682b546529d1f5d8f6e46d010dccdf6f8724354fcc",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Malware",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/ShadowWhisperer/BlockLists",
         "description": "Custom DNS block lists",
@@ -3817,8 +3817,8 @@
       "sha256": "780e21374126aff532c1ddd00fc0599f49951bf9b156a9c3c8dae5ea6ade9f1c",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Scam",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/ShadowWhisperer/BlockLists",
         "description": "Custom DNS block lists",
@@ -3856,8 +3856,8 @@
       "sha256": "bf5be293c27bdce0ab947c1df913b24759bef9247f8e87f601302dc119c0fc80",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/ShadowWhisperer/BlockLists",
         "description": "Custom DNS block lists",
@@ -3886,29 +3886,29 @@
       "alternativeMirrors": [
         "https://github.com/DNSBunker/CTI/raw/refs/heads/main/domains.txt"
       ],
-      "entries": 661956,
-      "declaredEntries": 661975,
+      "entries": 664828,
+      "declaredEntries": 664847,
       "formatType": "domains-subdomains",
       "detectedFormat": "domains",
       "license": "GPL-2.0-only",
       "expiry": null,
       "expiresHours": null,
-      "lastModified": "2026-12-31T23:17:23Z",
+      "lastModified": "2027-01-01T06:48:19Z",
       "version": null,
       "notes": null,
-      "sizeBytes": 14626324,
-      "sha256": "088624998ca69f97797e60506b7b468f436744e2d71c3d1087feb04c9c1b9f51",
+      "sizeBytes": 14691546,
+      "sha256": "bb41bd0c32066839926c808fa7e83a67eea1c9c547b3708e8a78eab549a043e8",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/DNSBunker/CTI/main/domains.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/DNSBunker/CTI",
         "description": "Cyber Threat Intelligence without the marketing",
         "license": null,
         "stars": 35,
         "archived": false,
-        "pushedAt": "2026-12-31T23:17:38Z"
+        "pushedAt": "2027-01-01T06:48:34Z"
       }
     },
     {
@@ -3943,13 +3943,13 @@
       "sha256": "e4c334bf3a551ff955538d37c5a0e7087499c5098cafcab4cc72efd23f771a32",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/badmojr/1Hosts/main/Lite/hosts.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/badmojr/1Hosts",
         "description": "Advanced DNS filter/blocklists for privacy, security, and clean browsing.",
         "license": "MPL-2.0",
-        "stars": 2313,
+        "stars": 2312,
         "archived": false,
         "pushedAt": "2026-09-03T12:28:12Z"
       }
@@ -3987,13 +3987,13 @@
       "sha256": "7f50a28f6a49c3ce83c28ce1014729d73f4715104b08e8d3a9ee24fe7b4e590b",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/badmojr/1Hosts/main/Xtra/hosts.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/badmojr/1Hosts",
         "description": "Advanced DNS filter/blocklists for privacy, security, and clean browsing.",
         "license": "MPL-2.0",
-        "stars": 2313,
+        "stars": 2312,
         "archived": false,
         "pushedAt": "2026-09-03T12:28:12Z"
       }
@@ -4029,8 +4029,8 @@
       "sha256": "ab12df220d2c20e659b66e65f8a015cb4c6eafa863d7312c605d7efefbe93d55",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/AdAway/adaway.github.io",
         "description": null,
@@ -4073,8 +4073,8 @@
       "sha256": "0f873a364ed7e8dc0eadbead3848bfcbcff6c007654bc22169c070898f79100e",
       "status": "ok",
       "servedFrom": "https://someonewhocares.org/hosts/zero/hosts",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -4107,8 +4107,8 @@
       "sha256": "fae6f4d954c7e46238d1b9965c41714073fb939d3d42d14f4b84131021be8935",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareHosts.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/DandelionSprout/adfilt",
         "description": "The place where I, DandelionSprout, store my web filter lists for countless topics, including my Nordic adblock list. As simple as that, really.",
@@ -4142,19 +4142,19 @@
       "lastModified": null,
       "version": null,
       "notes": null,
-      "sizeBytes": 58930,
-      "sha256": "6184625cfe577c5c168cc72275da6361091aeeffe3a1748130b2766b7a885503",
+      "sizeBytes": 58918,
+      "sha256": "eea38027bb0af086e7e4c5a53311c6000f8c195c19885ecdefe83fd8b2979025",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/durablenapkin/scamblocklist",
         "description": "A blocklist to protect users against untrustworthy sites.",
         "license": "MIT",
         "stars": 130,
         "archived": false,
-        "pushedAt": "2026-12-31T05:24:40Z"
+        "pushedAt": "2027-01-01T05:23:44Z"
       }
     },
     {
@@ -4186,8 +4186,8 @@
       "sha256": "5d9353a1294c0c12fb6caa7c9178224ae601f59a159ea5e4677da6b36208c876",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.2o7Net/hosts",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/FadeMind/hosts.extras",
         "description": "Extra rules for StevenBlack's hosts project [ https://git.io/Je0XR ] See also hosts.whitelists [ https://git.io/J3bdI ]",
@@ -4227,8 +4227,8 @@
       "sha256": "cceda7cdcd524f66ef14b66155a93f1effc3fe0c1931aa0a5db3e66779e99104",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Dead/hosts",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/FadeMind/hosts.extras",
         "description": "Extra rules for StevenBlack's hosts project [ https://git.io/Je0XR ] See also hosts.whitelists [ https://git.io/J3bdI ]",
@@ -4269,8 +4269,8 @@
       "sha256": "baedee79b7a3b9e1825080f4daf42a7d9dc37eda03a4381b332b7ef807129b0e",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Risk/hosts",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/FadeMind/hosts.extras",
         "description": "Extra rules for StevenBlack's hosts project [ https://git.io/Je0XR ] See also hosts.whitelists [ https://git.io/J3bdI ]",
@@ -4309,8 +4309,8 @@
       "sha256": "5e925892954443b0b0dcbfc26926d2f48e86034935887aad75a9aaaa0a8eeccc",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/FadeMind/hosts.extras",
         "description": "Extra rules for StevenBlack's hosts project [ https://git.io/Je0XR ] See also hosts.whitelists [ https://git.io/J3bdI ]",
@@ -4349,8 +4349,8 @@
       "sha256": "3ece2c35d8cb86f21c66baf1d6e9077403c8efdc11791dcb1bc47f399689f53f",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/jerryn70/GoodbyeAds/master/Hosts/GoodbyeAds.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/jerryn70/GoodbyeAds",
         "description": null,
@@ -4378,29 +4378,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/light.txt"
       ],
-      "entries": 171952,
-      "declaredEntries": 171952,
+      "entries": 171860,
+      "declaredEntries": 171860,
       "formatType": "hosts",
       "detectedFormat": "hosts",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T23:00:00Z",
-      "version": "2026.1230.2300.40",
+      "lastModified": "2026-12-31T23:01:00Z",
+      "version": "2026.1231.2301.09",
       "notes": null,
-      "sizeBytes": 5685155,
-      "sha256": "4db5d697eea9bb1d5c25554d9872ba408a1344ae613ba837fdffbe78564cf66e",
+      "sizeBytes": 5675988,
+      "sha256": "37c7c0c9468ab20d829fb63362d9cf7e8dbaf67b9d64fb3229023c23e246c709",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/hosts/light.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -4422,29 +4422,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/multi.txt"
       ],
-      "entries": 377618,
-      "declaredEntries": 377618,
+      "entries": 378775,
+      "declaredEntries": 378775,
       "formatType": "hosts",
       "detectedFormat": "hosts",
       "license": "GPL-3.0",
       "expiry": null,
       "expiresHours": null,
-      "lastModified": "2026-12-30T22:59:00Z",
-      "version": "2026.1230.2259.35",
+      "lastModified": "2026-12-31T23:00:00Z",
+      "version": "2026.1231.2300.06",
       "notes": null,
-      "sizeBytes": 11812130,
-      "sha256": "b863fbe8e9b59166b842c32a5d742a073520129e90e9a70c8ed43a9143d62d74",
+      "sizeBytes": 11856028,
+      "sha256": "eb1653740cb96d7306c8ee3bab53b2307a3a9a6cd5fb0971f39183c4a7842c73",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/hosts/multi.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -4470,29 +4470,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/pro.txt"
       ],
-      "entries": 466271,
-      "declaredEntries": 466271,
+      "entries": 467503,
+      "declaredEntries": 467503,
       "formatType": "hosts",
       "detectedFormat": "hosts",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T23:01:00Z",
-      "version": "2026.1230.2301.05",
+      "lastModified": "2026-12-31T23:01:00Z",
+      "version": "2026.1231.2301.36",
       "notes": null,
-      "sizeBytes": 14726465,
-      "sha256": "b8b431e118d40f204d414d337282f85a70483aa8fc4eb81413cdbcb07ebe78e1",
+      "sizeBytes": 14773213,
+      "sha256": "79d853af12a438c64e2f6685242f950d6b75495d357c0aa56e169416c26c703a",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/hosts/pro.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -4519,29 +4519,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/pro.plus.txt"
       ],
-      "entries": 539887,
-      "declaredEntries": 539887,
+      "entries": 541589,
+      "declaredEntries": 541589,
       "formatType": "hosts",
       "detectedFormat": "hosts",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T23:04:00Z",
-      "version": "2026.1230.2304.07",
+      "lastModified": "2026-12-31T23:04:00Z",
+      "version": "2026.1231.2304.50",
       "notes": "Aggressive: may block some legitimate sites.",
-      "sizeBytes": 16906020,
-      "sha256": "2c3f2620bb699a3852612c543e7583b9de56cd2943d70ef18e46850bf01d5217",
+      "sizeBytes": 16966438,
+      "sha256": "cd60c7df757ef9be11dd10db9c5465d7ed39d816663a8dd2a60d67d2d9d13987",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/hosts/pro.plus.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -4568,29 +4568,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/ultimate.txt"
       ],
-      "entries": 602345,
-      "declaredEntries": 602345,
+      "entries": 604108,
+      "declaredEntries": 604108,
       "formatType": "hosts",
       "detectedFormat": "hosts",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T23:05:00Z",
-      "version": "2026.1230.2305.57",
+      "lastModified": "2026-12-31T23:06:00Z",
+      "version": "2026.1231.2306.27",
       "notes": "Very aggressive: expect to allowlist things.",
-      "sizeBytes": 19163774,
-      "sha256": "7c31663c77d049a4c37232ac24f6880f4a5b8ffad548ba70937db2f73c17691c",
+      "sizeBytes": 19226203,
+      "sha256": "1d0639597c45e9233a9d6fb94c72d4a2f8f2b51d91d330a537f5fa5c6ede7426",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/hosts/ultimate.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -4610,29 +4610,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/doh.txt"
       ],
-      "entries": 4001,
-      "declaredEntries": 4001,
+      "entries": 4002,
+      "declaredEntries": 4002,
       "formatType": "hosts",
       "detectedFormat": "hosts",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T15:20:00Z",
-      "version": "2026.1230.1520.04",
+      "lastModified": "2026-12-31T19:14:00Z",
+      "version": "2026.1231.1914.27",
       "notes": null,
-      "sizeBytes": 105040,
-      "sha256": "ab226230f7897383fec5ad8e17371bb92b48f44707e3444d19b6b047519f75bd",
+      "sizeBytes": 105072,
+      "sha256": "f53fdbf2b91eafef18868519222c312e887057ec3aa9d5bf5befb929b9b32099",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/hosts/doh.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -4655,29 +4655,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/tif.txt"
       ],
-      "entries": 958153,
-      "declaredEntries": 958153,
+      "entries": 1107160,
+      "declaredEntries": 1107160,
       "formatType": "hosts",
       "detectedFormat": "hosts",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T22:50:00Z",
-      "version": "2026.1230.2250.22",
+      "lastModified": "2026-12-31T22:50:00Z",
+      "version": "2026.1231.2250.32",
       "notes": "Very large list.",
-      "sizeBytes": 25326472,
-      "sha256": "3846e5374ee6f7d712a60878bfa0cd6aa15dd1c5f6474043a0bb5f2e4236d6c9",
+      "sizeBytes": 29369597,
+      "sha256": "86c4321aebc4d335ae7373eafd2193dd803b14a7ff76ddb17f3f97c64ee4a342",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/hosts/tif.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -4696,29 +4696,29 @@
       ],
       "mainMirror": "https://raw.githubusercontent.com/FiltersHeroes/KADhosts/master/KADhosts.txt",
       "alternativeMirrors": [],
-      "entries": 51379,
+      "entries": 50863,
       "declaredEntries": null,
       "formatType": "hosts",
       "detectedFormat": "hosts",
       "license": "CC BY-SA 4.0",
       "expiry": "2 days",
       "expiresHours": 48,
-      "lastModified": "2026-12-31T14:36:00Z",
-      "version": "2026.12.31.0",
+      "lastModified": "2026-12-31T23:41:00Z",
+      "version": "2026.12.31.1",
       "notes": null,
-      "sizeBytes": 1561420,
-      "sha256": "e7ef8b763411727d8083b87185295619726f65cdfaa95125658f7d357c6983cb",
+      "sizeBytes": 1546207,
+      "sha256": "62509a9e714a30d1c59ed6e048afda4209d7aef85c5a3f1eb4cdcb481bf8916d",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/FiltersHeroes/KADhosts/master/KADhosts.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/FiltersHeroes/KADhosts",
         "description": "Wersja hosts, PiHole, dnsmasq, domenowa (Forti Guard) filtrów KAD",
         "license": "CC-BY-SA-4.0",
         "stars": 63,
         "archived": false,
-        "pushedAt": "2026-12-31T14:36:23Z"
+        "pushedAt": "2026-12-31T23:41:14Z"
       }
     },
     {
@@ -4738,22 +4738,22 @@
         "https://curbengh.github.io/malware-filter/phishing-filter-hosts.txt",
         "https://malware-filter.pages.dev/phishing-filter-hosts.txt"
       ],
-      "entries": 14269,
+      "entries": 14164,
       "declaredEntries": null,
       "formatType": "hosts",
       "detectedFormat": "hosts",
       "license": "CC0-1.0 / MIT",
       "expiry": "12 hours (update frequency)",
       "expiresHours": 12,
-      "lastModified": "2026-12-31T12:02:23Z",
+      "lastModified": "2027-01-01T00:02:31Z",
       "version": null,
       "notes": null,
-      "sizeBytes": 498644,
-      "sha256": "fd71d4bbfb810ee0131b62f5b1286f2c142021eca2bbfe33ba4a2002f76016b5",
+      "sizeBytes": 495156,
+      "sha256": "fa969606f868b63f6736fc74cc03ad6b7e8e3844fe1792a2194a7df7be2d8f93",
       "status": "ok",
       "servedFrom": "https://malware-filter.gitlab.io/malware-filter/phishing-filter-hosts.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -4773,22 +4773,22 @@
         "https://curbengh.github.io/malware-filter/urlhaus-filter-hosts.txt",
         "https://malware-filter.pages.dev/urlhaus-filter-hosts.txt"
       ],
-      "entries": 3186,
+      "entries": 3211,
       "declaredEntries": null,
       "formatType": "hosts",
       "detectedFormat": "hosts",
       "license": "CC0-1.0 / MIT",
       "expiry": "12 hours (update frequency)",
       "expiresHours": 12,
-      "lastModified": "2026-12-31T12:11:20Z",
+      "lastModified": "2027-01-01T00:14:25Z",
       "version": null,
       "notes": null,
-      "sizeBytes": 94232,
-      "sha256": "efd0071597df0ecbcebcb349ea1dc948f22c5ca74bb59be9d709c9bcc47009a0",
+      "sizeBytes": 95016,
+      "sha256": "d770f477984c5e96b7c020f6a4192fba9929f48588698ecf95d608ea491feff6",
       "status": "ok",
       "servedFrom": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-hosts.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -4820,8 +4820,8 @@
       "sha256": "0e8a05e0a2698b79f446abfe6299360d1af3be1fcd70c752d3f6952a26462359",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/mitchellkrogza/Badd-Boyz-Hosts/master/hosts",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/mitchellkrogza/Badd-Boyz-Hosts",
         "description": "A hosts file for use on any operating system to block bad domains out of your servers or devices.",
@@ -4860,8 +4860,8 @@
       "sha256": "305d2e095e5aa2bebb80384c1325354f4f477c2097fc5dbe9b10c49c1fc4453a",
       "status": "ok",
       "servedFrom": "https://winhelp2002.mvps.org/hosts.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -4892,8 +4892,8 @@
       "sha256": "41c0e875b48dc65282c9aee579ae315eb557f115be654d6a9e4fccac7db9a2d1",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hoshsadiq/adblock-nocoin-list",
         "description": "Block lists to prevent JavaScript miners ",
@@ -4931,8 +4931,8 @@
       "sha256": "b99976d8e13c2c57b881e405d1afe44b693c1858b33cd5f60aef2a3af43109b4",
       "status": "ok",
       "servedFrom": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -4964,15 +4964,15 @@
       "sha256": "9b0d3e97bb87366411db89ecc2c3bebe2f2b53ab42d869f2627f975145e51969",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/fakenews-only/hosts",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/StevenBlack/hosts",
         "description": "\uD83D\uDD12 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories.",
         "license": "MIT",
-        "stars": 31692,
+        "stars": 31691,
         "archived": false,
-        "pushedAt": "2026-12-31T21:00:49Z"
+        "pushedAt": "2027-01-01T00:56:10Z"
       }
     },
     {
@@ -5004,15 +5004,15 @@
       "sha256": "49eea07985ff318824743952f8d9c33ab07593b4636fb553567aa2344604c9c2",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/gambling-only/hosts",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/StevenBlack/hosts",
         "description": "\uD83D\uDD12 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories.",
         "license": "MIT",
-        "stars": 31692,
+        "stars": 31691,
         "archived": false,
-        "pushedAt": "2026-12-31T21:00:49Z"
+        "pushedAt": "2027-01-01T00:56:10Z"
       }
     },
     {
@@ -5044,15 +5044,15 @@
       "sha256": "fd107ad7fe82c49431dd532c537dfb6fa3b1f9cc20eec67d35e5d941b43f9570",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/porn-only/hosts",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/StevenBlack/hosts",
         "description": "\uD83D\uDD12 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories.",
         "license": "MIT",
-        "stars": 31692,
+        "stars": 31691,
         "archived": false,
-        "pushedAt": "2026-12-31T21:00:49Z"
+        "pushedAt": "2027-01-01T00:56:10Z"
       }
     },
     {
@@ -5084,15 +5084,15 @@
       "sha256": "2c145e34b31db5f83adb2870669819088dd8dd30b920fd44e5dcdce0834117d6",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/social-only/hosts",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/StevenBlack/hosts",
         "description": "\uD83D\uDD12 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories.",
         "license": "MIT",
-        "stars": 31692,
+        "stars": 31691,
         "archived": false,
-        "pushedAt": "2026-12-31T21:00:49Z"
+        "pushedAt": "2027-01-01T00:56:10Z"
       }
     },
     {
@@ -5126,15 +5126,15 @@
       "sha256": "dd31f90d261c1027c716c984d0f40bf7c9ee62502ef76309249daab8660bd928",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/StevenBlack/hosts",
         "description": "\uD83D\uDD12 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories.",
         "license": "MIT",
-        "stars": 31692,
+        "stars": 31691,
         "archived": false,
-        "pushedAt": "2026-12-31T21:00:49Z"
+        "pushedAt": "2027-01-01T00:56:10Z"
       }
     },
     {
@@ -5168,15 +5168,15 @@
       "sha256": "dd3b360ca3536424a4cbfb6ef0af72291b0831892f9fea7e11fb53c82038bdf2",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/StevenBlack/hosts/master/data/StevenBlack/hosts",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/StevenBlack/hosts",
         "description": "\uD83D\uDD12 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories.",
         "license": "MIT",
-        "stars": 31692,
+        "stars": 31691,
         "archived": false,
-        "pushedAt": "2026-12-31T21:00:49Z"
+        "pushedAt": "2027-01-01T00:56:10Z"
       }
     },
     {
@@ -5214,15 +5214,15 @@
       "sha256": "9f5eb3768d80c9a37711eed99574e6f5e2e321d4ea14a031ed23fad13f167f74",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/fakenews-gambling-porn-social/hosts",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/StevenBlack/hosts",
         "description": "\uD83D\uDD12 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories.",
         "license": "MIT",
-        "stars": 31692,
+        "stars": 31691,
         "archived": false,
-        "pushedAt": "2026-12-31T21:00:49Z"
+        "pushedAt": "2027-01-01T00:56:10Z"
       }
     },
     {
@@ -5258,15 +5258,15 @@
       "sha256": "c6937a286baffcc92858239d6b6b13e983002bd33a0e3b3af7fc8c2c2e6c073e",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/fakenews-gambling/hosts",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/StevenBlack/hosts",
         "description": "\uD83D\uDD12 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories.",
         "license": "MIT",
-        "stars": 31692,
+        "stars": 31691,
         "archived": false,
-        "pushedAt": "2026-12-31T21:00:49Z"
+        "pushedAt": "2027-01-01T00:56:10Z"
       }
     },
     {
@@ -5301,15 +5301,15 @@
       "sha256": "0747189630af09ce28cf62633433b3f2c778664e957ba825f179890d0683a47e",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/porn/hosts",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/StevenBlack/hosts",
         "description": "\uD83D\uDD12 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories.",
         "license": "MIT",
-        "stars": 31692,
+        "stars": 31691,
         "archived": false,
-        "pushedAt": "2026-12-31T21:00:49Z"
+        "pushedAt": "2027-01-01T00:56:10Z"
       }
     },
     {
@@ -5342,8 +5342,8 @@
       "sha256": "6ce6351150ffc859f50e90c37a121b281082a35e9fc60539daca72c8093a53f3",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/blocklistproject/Lists/master/abuse.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/blocklistproject/Lists",
         "description": "Primary Block Lists",
@@ -5382,8 +5382,8 @@
       "sha256": "bf23271a8dab547e6aeff1940d1a4d1263940c92fc3a5d1e299779a3ca712692",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/blocklistproject/Lists/master/ads.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/blocklistproject/Lists",
         "description": "Primary Block Lists",
@@ -5423,8 +5423,8 @@
       "sha256": "05369cce99718349a5303fb9ec58f0409697ecf8b13bacf1bcde88ef1bc8ef8e",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/blocklistproject/Lists/master/basic.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/blocklistproject/Lists",
         "description": "Primary Block Lists",
@@ -5464,8 +5464,8 @@
       "sha256": "5959265e5f86346c9561d3d8b599922584eee7afcdcf208465e4380bf6507b17",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/blocklistproject/Lists/master/crypto.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/blocklistproject/Lists",
         "description": "Primary Block Lists",
@@ -5505,8 +5505,8 @@
       "sha256": "6bb74f2803e5fcf6e7fef7bd3bb71d89688d2277864bc0055d2e400f3891b3ab",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/blocklistproject/Lists/master/fraud.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/blocklistproject/Lists",
         "description": "Primary Block Lists",
@@ -5545,8 +5545,8 @@
       "sha256": "d583202e86eb80f8cb6311e65d10f36e472d921d7cac5ff18e98d7dd0b9cf439",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/blocklistproject/Lists/master/gambling.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/blocklistproject/Lists",
         "description": "Primary Block Lists",
@@ -5586,8 +5586,8 @@
       "sha256": "0b439fa1a71f1482eaf922321ee7c824beabebdd81173b68ead7e4ffa07e0115",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/blocklistproject/Lists/master/malware.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/blocklistproject/Lists",
         "description": "Primary Block Lists",
@@ -5627,8 +5627,8 @@
       "sha256": "4407e6b9af2fa1e4def92ed523643a3380448fde81837341ffc596c6e781f134",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/blocklistproject/Lists/master/phishing.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/blocklistproject/Lists",
         "description": "Primary Block Lists",
@@ -5667,8 +5667,8 @@
       "sha256": "425590c37e3ea624fdf646b14ba661f8b8f38391686adcf02b73f8b2d74b0db1",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/blocklistproject/Lists/master/porn.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/blocklistproject/Lists",
         "description": "Primary Block Lists",
@@ -5708,8 +5708,8 @@
       "sha256": "a5f777e07f2636c17f2f4027d65e2ce30782b5500da33c26660300847ca79f1b",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/blocklistproject/Lists/master/ransomware.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/blocklistproject/Lists",
         "description": "Primary Block Lists",
@@ -5749,8 +5749,8 @@
       "sha256": "799a5a8282f3b6980c508c917bf1b3f802c5c67a6bb419f90b55fe58869aa07e",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/blocklistproject/Lists/master/redirect.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/blocklistproject/Lists",
         "description": "Primary Block Lists",
@@ -5790,8 +5790,8 @@
       "sha256": "0a8071ae6dfdb6b7f3e189efd01a0acc1ed55f85ec9d734c9ac0b2838f52e045",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/blocklistproject/Lists/master/scam.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/blocklistproject/Lists",
         "description": "Primary Block Lists",
@@ -5831,8 +5831,8 @@
       "sha256": "4dbc9117ccef3e629cdce616d79901371a54c2a82ca9dec639dabfcc7faf617b",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/blocklistproject/Lists/master/smart-tv.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/blocklistproject/Lists",
         "description": "Primary Block Lists",
@@ -5871,8 +5871,8 @@
       "sha256": "5ac7c6b68b8e48014de117ea87453e903aac7aaaaf5607a00f9e639933aefcdc",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/blocklistproject/Lists/master/tiktok.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/blocklistproject/Lists",
         "description": "Primary Block Lists",
@@ -5911,8 +5911,8 @@
       "sha256": "f1de1c81739ce2480b1dea890e9be6a1212008b19318b585102cc64e7013b0f1",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/blocklistproject/Lists/master/tracking.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/blocklistproject/Lists",
         "description": "Primary Block Lists",
@@ -5940,29 +5940,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/light-compressed.txt"
       ],
-      "entries": 171952,
-      "declaredEntries": 19106,
+      "entries": 171860,
+      "declaredEntries": 19096,
       "formatType": "hosts-compressed",
       "detectedFormat": "hosts-compressed",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T23:00:00Z",
-      "version": "2026.1230.2300.40",
+      "lastModified": "2026-12-31T23:01:00Z",
+      "version": "2026.1231.2301.09",
       "notes": null,
-      "sizeBytes": 4462409,
-      "sha256": "0161c37d24b671f1bcbb650cffcd07d77ad4f6038d8f506df427dbc741cedce4",
+      "sizeBytes": 4453898,
+      "sha256": "30a64b728f542f88221e38c06f57cc28c0219e24e19e7de5a09f712fc1076895",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/hosts/light-compressed.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -5984,29 +5984,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/multi-compressed.txt"
       ],
-      "entries": 377618,
-      "declaredEntries": 41958,
+      "entries": 378775,
+      "declaredEntries": 42087,
       "formatType": "hosts-compressed",
       "detectedFormat": "hosts-compressed",
       "license": "GPL-3.0",
       "expiry": null,
       "expiresHours": null,
-      "lastModified": "2026-12-30T22:59:00Z",
-      "version": "2026.1230.2259.35",
+      "lastModified": "2026-12-31T23:00:00Z",
+      "version": "2026.1231.2300.06",
       "notes": null,
-      "sizeBytes": 9126872,
-      "sha256": "a3d94f95aa81a75b43faafb229cfe1e86ceef66a6e55a51e8ec0e0d7184dbf8d",
+      "sizeBytes": 9162546,
+      "sha256": "b85375f06923c74ccc36b84c43fa7864dfe226c412e7825a851f2cce81b169f9",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/hosts/multi-compressed.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -6032,29 +6032,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/pro-compressed.txt"
       ],
-      "entries": 466271,
-      "declaredEntries": 51808,
+      "entries": 467503,
+      "declaredEntries": 51945,
       "formatType": "hosts-compressed",
       "detectedFormat": "hosts-compressed",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T23:01:00Z",
-      "version": "2026.1230.2301.05",
+      "lastModified": "2026-12-31T23:01:00Z",
+      "version": "2026.1231.2301.36",
       "notes": null,
-      "sizeBytes": 11410783,
-      "sha256": "432769709a9c2008992246ce77f66dd5be64d1a5c99754570fa932468ee91221",
+      "sizeBytes": 11448771,
+      "sha256": "ef88956326c26f1d62a83faa370816f63932afdcbd99e39ca868eb2db3c8960b",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/hosts/pro-compressed.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -6081,29 +6081,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/pro.plus-compressed.txt"
       ],
-      "entries": 539887,
-      "declaredEntries": 59988,
+      "entries": 541589,
+      "declaredEntries": 60177,
       "formatType": "hosts-compressed",
       "detectedFormat": "hosts-compressed",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T23:04:00Z",
-      "version": "2026.1230.2304.07",
+      "lastModified": "2026-12-31T23:04:00Z",
+      "version": "2026.1231.2304.50",
       "notes": "Aggressive: may block some legitimate sites.",
-      "sizeBytes": 13066850,
-      "sha256": "66f29f2d72d7f1585a66222154c6de1954ec280b23a2e949da46c71e061251cd",
+      "sizeBytes": 13115164,
+      "sha256": "9851ba4465d96059742bf6d73f6d5b333e88453a6d13138ecc2f317a6c123b5a",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/hosts/pro.plus-compressed.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -6130,29 +6130,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/ultimate-compressed.txt"
       ],
-      "entries": 602345,
-      "declaredEntries": 66928,
+      "entries": 604108,
+      "declaredEntries": 67124,
       "formatType": "hosts-compressed",
       "detectedFormat": "hosts-compressed",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T23:05:00Z",
-      "version": "2026.1230.2305.57",
+      "lastModified": "2026-12-31T23:06:00Z",
+      "version": "2026.1231.2306.27",
       "notes": "Very aggressive: expect to allowlist things.",
-      "sizeBytes": 14880460,
-      "sha256": "386ee672255e405b3c8f02b0dade95a0b1eb27d35034232e058b50087b1903d2",
+      "sizeBytes": 14930353,
+      "sha256": "98dfefa699c80927726a2b8b72665abdc80ab4091327dcf280155bcabfd72a94",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/hosts/ultimate-compressed.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -6172,29 +6172,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/doh-compressed.txt"
       ],
-      "entries": 4001,
+      "entries": 4002,
       "declaredEntries": 445,
       "formatType": "hosts-compressed",
       "detectedFormat": "hosts-compressed",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T15:20:00Z",
-      "version": "2026.1230.1520.04",
+      "lastModified": "2026-12-31T19:14:00Z",
+      "version": "2026.1231.1914.27",
       "notes": null,
-      "sizeBytes": 76614,
-      "sha256": "bcc534eb3fcc8d1a1da52734c3d741574faf80dac7db1952d8a0e8dc570a54b5",
+      "sizeBytes": 76638,
+      "sha256": "df8e0ad24fb2eff5d7f4b7f6a864c88c16b9ab240fca8c1707bfe728ff5a0ae7",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/hosts/doh-compressed.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -6217,29 +6217,29 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/tif-compressed.txt"
       ],
-      "entries": 958153,
-      "declaredEntries": 106462,
+      "entries": 1107160,
+      "declaredEntries": 123018,
       "formatType": "hosts-compressed",
       "detectedFormat": "hosts-compressed",
       "license": "GPL-3.0",
       "expiry": "8 hours",
       "expiresHours": 8,
-      "lastModified": "2026-12-30T22:50:00Z",
-      "version": "2026.1230.2250.22",
+      "lastModified": "2026-12-31T22:50:00Z",
+      "version": "2026.1231.2250.32",
       "notes": "Very large list.",
-      "sizeBytes": 18512967,
-      "sha256": "912333ec8c6bf77d4f3de24b5fb5fd517f01068551a3bc7a62629c9ad5471143",
+      "sizeBytes": 21496483,
+      "sha256": "71931542ed111b5f7a6e9d4178c7da2ce4be8ff972edf715eec16cb4e85c75f8",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists-legacy@latest/hosts/tif-compressed.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists-legacy",
         "description": "DNS Blocklists in the legacy subdomain and hosts format",
         "license": "GPL-3.0",
         "stars": 83,
         "archived": false,
-        "pushedAt": "2026-12-30T23:44:06Z"
+        "pushedAt": "2026-12-31T23:48:58Z"
       }
     },
     {
@@ -6276,15 +6276,15 @@
       "sha256": "6f838f98985dcb368248d39ce3ee9e8296457773e1b204881896a3954ba61f31",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/light.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -6322,15 +6322,15 @@
       "sha256": "88e99906b9b61bf58b2274df4b18fafbae67176322318d88e9d9da249eb1748f",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/multi.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -6372,15 +6372,15 @@
       "sha256": "bca9f2b13326a22b4beb43a9a98a7e217211c06326722086eaced9fc62415e79",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/pro.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -6423,15 +6423,15 @@
       "sha256": "bcea818243f678724e08d7c85ca39bd369289e2e505ab70c19e191e2607d24c4",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/pro.plus.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -6474,15 +6474,15 @@
       "sha256": "479ba15da21b72bd90d61cceb4f71c0207244c209eb763100da753f6dc440fb4",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/ultimate.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -6518,15 +6518,15 @@
       "sha256": "3d8d079f84f6d3328e9a644eda0eef3d11f524a362577c47eb9558a6919730ad",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/doh.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -6565,15 +6565,15 @@
       "sha256": "43e65020635b6730cc0cf72bb918c4b9ff9381068ac30a2d48b2855a1a5b88d0",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/tif.medium.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -6612,15 +6612,15 @@
       "sha256": "490298fc37209bd2bb003db251a9087c2f89b138068e4f32b8dd849aee289618",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/rpz/tif.mini.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -6641,22 +6641,22 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/sjhgvr/oisd/main/rpz_big.txt"
       ],
-      "entries": 441841,
-      "declaredEntries": 441846,
+      "entries": 424945,
+      "declaredEntries": 424950,
       "formatType": "rpz",
       "detectedFormat": "rpz",
       "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
       "expiry": "1 hours",
       "expiresHours": 1,
-      "lastModified": "2026-12-31T23:06:47Z",
-      "version": "202612312306",
+      "lastModified": "2027-01-01T06:15:59Z",
+      "version": "202701010615",
       "notes": null,
-      "sizeBytes": 12599532,
-      "sha256": "4fc62274598fc8cdaca3c0f7f54fd04ec785e17b4c6e164d6538a7dbffdf3137",
+      "sizeBytes": 12115016,
+      "sha256": "c13d30d0a9dbedd3ceb7ae1a799bcf8ebf2dd769a9a11ed29e6ca4c5ad6b2adf",
       "status": "ok",
       "servedFrom": "https://big.oisd.nl/rpz",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -6675,22 +6675,22 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/sjhgvr/oisd/main/rpz_small.txt"
       ],
-      "entries": 143121,
-      "declaredEntries": 143122,
+      "entries": 141159,
+      "declaredEntries": 141160,
       "formatType": "rpz",
       "detectedFormat": "rpz",
       "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
       "expiry": "1 hours",
       "expiresHours": 1,
-      "lastModified": "2026-12-31T20:11:36Z",
-      "version": "202612312011",
+      "lastModified": "2027-01-01T06:16:57Z",
+      "version": "202701010616",
       "notes": null,
-      "sizeBytes": 4079502,
-      "sha256": "12b8a498741688979f82063fd7e32559cad0b72f287835c46b266620a8eff405",
+      "sizeBytes": 4020898,
+      "sha256": "6b6d804a824572da9169a9f529571f47c1ee52a62f2fbd0b98fcc5d86b8c0052",
       "status": "ok",
       "servedFrom": "https://small.oisd.nl/rpz",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -6725,13 +6725,13 @@
       "sha256": "76f66fd92b9fb63bbba2c68af9213068e946c78e4e8815b2dc06044d658c1994",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/badmojr/1Hosts/main/Lite/wildcards.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/badmojr/1Hosts",
         "description": "Advanced DNS filter/blocklists for privacy, security, and clean browsing.",
         "license": "MPL-2.0",
-        "stars": 2313,
+        "stars": 2312,
         "archived": false,
         "pushedAt": "2026-09-03T12:28:12Z"
       }
@@ -6769,13 +6769,13 @@
       "sha256": "ec1ecacfa18394fa0c0b41b784beb80fc72120c60b0a1671564910833b142aa0",
       "status": "ok",
       "servedFrom": "https://raw.githubusercontent.com/badmojr/1Hosts/main/Xtra/wildcards.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/badmojr/1Hosts",
         "description": "Advanced DNS filter/blocklists for privacy, security, and clean browsing.",
         "license": "MPL-2.0",
-        "stars": 2313,
+        "stars": 2312,
         "archived": false,
         "pushedAt": "2026-09-03T12:28:12Z"
       }
@@ -6814,15 +6814,15 @@
       "sha256": "d83f567f565802321221520c43dcd4dd38c840f13e85ff8b67eed813d624651c",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/light.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -6860,15 +6860,15 @@
       "sha256": "49c320167b4bf893fbb84789139dda6fe18ed90f77c0fd0d6af9bf3669a8e871",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/multi.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -6910,15 +6910,15 @@
       "sha256": "22f01f5d45288886bd7f4ff98e837b1fa214c3ee27efa091d54e7190c9bcd1cb",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/pro.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -6961,15 +6961,15 @@
       "sha256": "7dddc367b39464a4aefe3129685618fbeea0fd17657cf8373a1cdef540f08743",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/pro.plus.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7012,15 +7012,15 @@
       "sha256": "61bad85d108aa725aadab7f2afb52c9c9408dc5647a53d7ff871f2addd2cc132",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/ultimate.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7056,15 +7056,15 @@
       "sha256": "dd8852d05774b1c509922ad0ddef93db31e82eec2e5c22290ed75533ecb10c99",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.amazon.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7100,15 +7100,15 @@
       "sha256": "e32c7859a627674045e948a3d3abafb6971988a48c767bc04619d567250f63cf",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.apple.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7144,15 +7144,15 @@
       "sha256": "60019ab6da3b91cce4079fc5b22a8adfd31e1129aaa712e5f9656ad504e4c058",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.huawei.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7188,15 +7188,15 @@
       "sha256": "a05de7199fdf6fe9d4220f5848a1933b0fdcd99efd7635315a05b618f516708a",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.lgwebos.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7232,15 +7232,15 @@
       "sha256": "dc4af459cbcebdd180b760743a86c5fef7970f6a3dfbd693871d08d697e86030",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.oppo-realme.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7276,15 +7276,15 @@
       "sha256": "120c53363dc3c768aec11b211d19e1048aa2686916a5e67822f081f778bc1588",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.roku.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7320,15 +7320,15 @@
       "sha256": "6627e51479dd0d76abd6d0fc602cdb9e5395a28cfb5474866176fd64a2b1261c",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.samsung.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7364,15 +7364,15 @@
       "sha256": "9427acefddc8457c87ed8bab89aa9964bc20ef9e6a1eb458484f7deff34da2a9",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.tiktok.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7408,15 +7408,15 @@
       "sha256": "e0d6fe85f986118882f75c81b4285f372084db5b33c966e09e95a916f45f2c63",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.tiktok.extended.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7452,15 +7452,15 @@
       "sha256": "f7fbea28cd729df787aab8445ef9d164232819a257bb9751a5831b39bacb745e",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.vivo.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7496,15 +7496,15 @@
       "sha256": "2c49053a37844d8b6fac6d9cb1bfd6538615807badc2039b049a6f811bdaa9c5",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.winoffice.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7540,15 +7540,15 @@
       "sha256": "6ac5a31b3a52f20ca80b906a8f6a011e19ea6b5ac007b9a0b9b9ff45ca1bcabc",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.xiaomi.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7584,15 +7584,15 @@
       "sha256": "f4e7caaa6e29474df0897450d3384c016c5d6b4f171263632f89fac700639b0d",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/hoster.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7628,15 +7628,15 @@
       "sha256": "dc914fa944eb515fe4e33d27fe88cdbb14129d83dc7ab106a737b517b802338a",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/dyndns.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7672,15 +7672,15 @@
       "sha256": "0b0dfa65e7174ac4cbcfabb18063e7d1f9dd3ed6c30f74e03dfa782fb411886d",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7718,15 +7718,15 @@
       "sha256": "a97857c5f4ac5a2e9309827fe363296b7dd2a6738a194046d955c1bd24f051f8",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7762,15 +7762,15 @@
       "sha256": "9dfc2dedd130882bab9481ba92ad1f69ed7e3cd244bdb6b3d5ea4638a76cbd0c",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/fake.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7809,15 +7809,15 @@
       "sha256": "e1016d31fb849755befb74f16085d5fe6ec10137c15c9a1386c5544ea7f592fe",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/tif.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7856,15 +7856,15 @@
       "sha256": "7905419271b072d7cd8a9b8190b8d53e50c4dcf97546d5acb14153a381df3b52",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/tif.medium.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7903,15 +7903,15 @@
       "sha256": "2e70c941874e5ebe5fc8a860165eafcda803aa081eebc31a5124063e946422d1",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/tif.mini.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7946,15 +7946,15 @@
       "sha256": "c1327d8c2cf7f28edfeb17d8bb9616c4965103e503e5863142dafaad3c5be0b2",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/urlshortener.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -7988,15 +7988,15 @@
       "sha256": "14ca351985ebb02c8637f46e8279cf60fbd0e373ebc310d07a6b48f0688e17d3",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/anti.piracy.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -8030,15 +8030,15 @@
       "sha256": "68f89c21c9761bcaab5feb6fa3e135b7a2ed6859a218799693b222d1a4ba1855",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/gambling.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -8073,15 +8073,15 @@
       "sha256": "8b4a5c6a6bfc9ad3968f5ac58591acf5b116114b75621c14a4d7501469f8129a",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/nsfw.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -8116,15 +8116,15 @@
       "sha256": "b68792c35a02b39138c4893179b122e713dcc40326483c1072e518305ad0c1c9",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/popupads.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -8158,15 +8158,15 @@
       "sha256": "63ae35b6dc1f0cade6870dd80b18a51d7acba2b9f36381c6cbd3afbe4f93e531",
       "status": "ok",
       "servedFrom": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/social.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": {
         "url": "https://github.com/hagezi/dns-blocklists",
         "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
         "license": "GPL-3.0",
-        "stars": 30355,
+        "stars": 30359,
         "archived": false,
-        "pushedAt": "2026-12-31T23:31:04Z"
+        "pushedAt": "2026-12-31T23:49:33Z"
       }
     },
     {
@@ -8187,22 +8187,22 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/sjhgvr/oisd/main/domainswild_big.txt"
       ],
-      "entries": 220923,
-      "declaredEntries": 220923,
+      "entries": 212475,
+      "declaredEntries": 212475,
       "formatType": "wildcard-asterisk",
       "detectedFormat": "wildcard-asterisk",
       "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
       "expiry": "1 hours",
       "expiresHours": 1,
-      "lastModified": "2026-12-31T23:06:46Z",
-      "version": "202612312306",
+      "lastModified": "2027-01-01T06:15:56Z",
+      "version": "202701010615",
       "notes": null,
-      "sizeBytes": 4753577,
-      "sha256": "1540d80ceecd4dbd661776bb7a9df35784d39986307d52c0b4139338b2c54be1",
+      "sizeBytes": 4570455,
+      "sha256": "f85d3ab29fec83467e8f1df9d20a37472586fa0e62b25959b718a31e3f458604",
       "status": "ok",
       "servedFrom": "https://big.oisd.nl/domainswild",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -8221,22 +8221,22 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/sjhgvr/oisd/main/domainswild_nsfw.txt"
       ],
-      "entries": 513075,
-      "declaredEntries": 513075,
+      "entries": 514425,
+      "declaredEntries": 514425,
       "formatType": "wildcard-asterisk",
       "detectedFormat": "wildcard-asterisk",
       "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
       "expiry": "1 hours",
       "expiresHours": 1,
-      "lastModified": "2026-12-31T21:06:58Z",
-      "version": "202612312106",
+      "lastModified": "2027-01-01T05:03:34Z",
+      "version": "202701010503",
       "notes": null,
-      "sizeBytes": 9882788,
-      "sha256": "20a4368b63b0bca779c8866cb46aaa8bb9f0bfc4aeb4ce39a3ca84d8d99faad8",
+      "sizeBytes": 9904983,
+      "sha256": "972daac152553c457e2ce85df4ebb4a845ffe9c70726643d029b0658c5e2d4b5",
       "status": "ok",
       "servedFrom": "https://nsfw.oisd.nl/domainswild",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -8255,22 +8255,22 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/sjhgvr/oisd/main/domainswild_small.txt"
       ],
-      "entries": 71561,
-      "declaredEntries": 71561,
+      "entries": 70580,
+      "declaredEntries": 70580,
       "formatType": "wildcard-asterisk",
       "detectedFormat": "wildcard-asterisk",
       "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
       "expiry": "1 hours",
       "expiresHours": 1,
-      "lastModified": "2026-12-31T20:11:36Z",
-      "version": "202612312011",
+      "lastModified": "2027-01-01T06:16:56Z",
+      "version": "202701010616",
       "notes": null,
-      "sizeBytes": 1539096,
-      "sha256": "328403eba6836a795026c199a6df3eea87165d0a60289a2e95eb495cf54f7f4a",
+      "sizeBytes": 1516661,
+      "sha256": "e94cad40266a915721f6e0287544f8923f25280956d53a7181924221839d44d6",
       "status": "ok",
       "servedFrom": "https://small.oisd.nl/domainswild",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -8291,22 +8291,22 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/sjhgvr/oisd/main/domainswild2_big.txt"
       ],
-      "entries": 220918,
-      "declaredEntries": 220923,
+      "entries": 212470,
+      "declaredEntries": 212475,
       "formatType": "wildcard-domains",
       "detectedFormat": "domains",
       "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
       "expiry": "1 hours",
       "expiresHours": 1,
-      "lastModified": "2026-12-31T23:06:46Z",
-      "version": "202612312306",
+      "lastModified": "2027-01-01T06:15:56Z",
+      "version": "202701010615",
       "notes": null,
-      "sizeBytes": 4311740,
-      "sha256": "bbdcaddbebe425bd5c61793856d9b2d80d070bf6c894f09bb0c4a136fbd47dce",
+      "sizeBytes": 4145514,
+      "sha256": "5c2cb886e7187bbb691ca8de9d40d04637672849f3abb932b419baa0d6f8c301",
       "status": "ok",
       "servedFrom": "https://big.oisd.nl/domainswild2",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -8325,22 +8325,22 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/sjhgvr/oisd/main/domainswild2_nsfw.txt"
       ],
-      "entries": 513072,
-      "declaredEntries": 513075,
+      "entries": 514422,
+      "declaredEntries": 514425,
       "formatType": "wildcard-domains",
       "detectedFormat": "domains",
       "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
       "expiry": "1 hours",
       "expiresHours": 1,
-      "lastModified": "2026-12-31T21:06:58Z",
-      "version": "202612312106",
+      "lastModified": "2027-01-01T05:03:34Z",
+      "version": "202701010503",
       "notes": null,
-      "sizeBytes": 8856647,
-      "sha256": "f4a21fd855697a3fa1564e9a409c84207a00eabc6ce92661f2cb40dc8ec0419a",
+      "sizeBytes": 8876142,
+      "sha256": "3dbcd03b96b6b4d5bd0f98526040b7d35873dd0e420c722a39a48b7133a29af1",
       "status": "mirror",
       "servedFrom": "https://raw.githubusercontent.com/sjhgvr/oisd/main/domainswild2_nsfw.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     },
     {
@@ -8359,22 +8359,22 @@
       "alternativeMirrors": [
         "https://raw.githubusercontent.com/sjhgvr/oisd/main/domainswild2_small.txt"
       ],
-      "entries": 71560,
-      "declaredEntries": 71561,
+      "entries": 70579,
+      "declaredEntries": 70580,
       "formatType": "wildcard-domains",
       "detectedFormat": "domains",
       "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
       "expiry": "1 hours",
       "expiresHours": 1,
-      "lastModified": "2026-12-31T20:11:36Z",
-      "version": "202612312011",
+      "lastModified": "2027-01-01T06:16:56Z",
+      "version": "202701010616",
       "notes": null,
-      "sizeBytes": 1395983,
-      "sha256": "e3986d2640dccf638c6c586b4f2311bb6610ff91f53d4af86b1618df29949818",
+      "sizeBytes": 1375510,
+      "sha256": "5a4ae5130ea81e4b6ed441c37f3b8598567b7df7ef95e3468196d059a705efed",
       "status": "mirror",
       "servedFrom": "https://raw.githubusercontent.com/sjhgvr/oisd/main/domainswild2_small.txt",
-      "lastChecked": "2026-12-31T23:35:07Z",
-      "lastSuccess": "2026-12-31T23:35:07Z",
+      "lastChecked": "2027-01-01T06:50:13Z",
+      "lastSuccess": "2027-01-01T06:50:13Z",
       "repository": null
     }
   ]
